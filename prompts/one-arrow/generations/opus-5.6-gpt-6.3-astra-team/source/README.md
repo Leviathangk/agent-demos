@@ -26,7 +26,7 @@ Put a Python environment in `<work folder>/venv` and work from that folder. Then
 - the [Human Base Meshes](https://www.blender.org/download/demo-files/#assets) bundle 1.4.1, unpacked into `assets/human/`
 - the four Poly Haven files from the [credits](../CREDITS.md), with `tools/ph.py get <id> 4k` (2k for the bark)
 
-If you only want the finished parts (arrow, bow, army, fortress and so on), they are in the release as `one-arrow-originals.zip`. They belong in `publish/`.
+If you only want the finished parts (arrow, bow, army, fortress and so on), they are in the release as `one-arrow-originals.zip` and `one-arrow-originals-motion.zip`. The contents of their `parts` folder belong in `publish/`.
 
 ## Build order
 

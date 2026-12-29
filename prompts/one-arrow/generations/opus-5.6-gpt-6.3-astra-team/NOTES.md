@@ -68,7 +68,7 @@ One unbroken take, 1920 x 1080, 24 fps: 846 frames of picture and 18 black ones,
 
 ## About these files
 - `one-arrow.mp4` is a 93 MB two-pass copy. The [165 MB original](https://github.com/RezAIT00/agent-demos/releases/download/one-arrow-scene/one-arrow-full-quality.mp4), a [version without music](https://github.com/RezAIT00/agent-demos/releases/download/one-arrow-scene/one-arrow-no-music.mp4) and the [ProRes master](https://github.com/RezAIT00/agent-demos/releases/download/one-arrow-scene/one-arrow-master.mov) are in the release.
-- The [Blender scenes](https://github.com/RezAIT00/agent-demos/releases/tag/one-arrow-scene) are the ones the film was rendered from, with file paths cleaned up. @@TESTED@@
+- The [Blender scenes](https://github.com/RezAIT00/agent-demos/releases/tag/one-arrow-scene) are the ones the film was rendered from, with file paths cleaned up. One frame of each scene was rendered again from the release files and matches the film before the grade. In R04, the light of the sparks on the mud lags behind by one rendered frame when frames are rendered in a row. The film has that too, so a single frame of R04 comes out slightly brighter there.
 - [`source/README.md`](source/README.md) explains the scripts.
 - In the prompts and scripts, local paths are replaced with `{{FOLDER}}` and `{{BLENDER}}`, and one list of private words in a check script is blanked. Nothing else in them was changed.
 - Not in the repo: rendered frames, the work files of the simulations, test images and reference photos. Links to test images inside the agents' notes therefore don't work.
