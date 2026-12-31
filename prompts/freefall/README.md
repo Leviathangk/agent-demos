@@ -2,7 +2,7 @@
 
 A steel cable snaps above an empty opera house. In one continuous shot, the camera dives through a falling chandelier and slips beneath it just before it hits the stage.
 
-**[Watch the film](https://rezait00.github.io/agent-demos/prompts/freefall/generations/opus-5.6-gpt-6.3-astra-team/)** ? **[Read the full production prompt](prompt.md)** ? [Download the original MP4](https://github.com/RezAIT00/agent-demos/releases/download/freefall/freefall.mp4)
+**[Watch the film](https://rezait00.github.io/agent-demos/prompts/freefall/generations/opus-5.6-gpt-6.3-astra-team/)** &middot; **[Read the full production prompt](prompt.md)** &middot; [Download the original MP4](https://github.com/RezAIT00/agent-demos/releases/download/freefall/freefall.mp4)
 
 [![A cut crystal reflecting the opera house](generations/opus-5.6-gpt-6.3-astra-team/poster.jpg)](https://rezait00.github.io/agent-demos/prompts/freefall/generations/opus-5.6-gpt-6.3-astra-team/)
 
