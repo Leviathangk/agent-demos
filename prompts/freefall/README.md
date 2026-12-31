@@ -4,6 +4,8 @@ A steel cable snaps above an empty opera house. In one continuous shot, the came
 
 **[Watch the film](https://rezait00.github.io/agent-demos/prompts/freefall/generations/opus-5.6-gpt-6.3-astra-team/)** &middot; **[Read the full production prompt](prompt.md)** &middot; [Download the original MP4](https://github.com/RezAIT00/agent-demos/releases/download/freefall/freefall.mp4)
 
+**[Download the packed Blender scene](https://github.com/RezAIT00/agent-demos/releases/download/freefall/FREEFALL-Reveal.blend)** &middot; [Full project, scripts and restore instructions](project/)
+
 [![A cut crystal reflecting the opera house](generations/opus-5.6-gpt-6.3-astra-team/poster.jpg)](https://rezait00.github.io/agent-demos/prompts/freefall/generations/opus-5.6-gpt-6.3-astra-team/)
 
 ## Generations
